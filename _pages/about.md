@@ -43,6 +43,13 @@ My main research interests lie in formal methods for concurrent and distributed 
 * Doriana Medić (PhD, Relative expressiveness of calculi for reversible concurrency)
 
 # Current Working Papers
+* Modeling Error Propagation in CCS with McCarthy-Style Three-Valued Logic [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6172806)
+* Hereditary History-Preserving  Bisimilarity: Characterizations Via Backward Ready Multisets [preprint](https://arxiv.org/pdf/2512.06959)
+
+
+## Events
+* PC Member of CONCUR 2027
+* PC Member of Reversible Comptuation 2027
 
 
 ## Past Events

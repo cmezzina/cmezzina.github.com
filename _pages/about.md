@@ -24,9 +24,9 @@ From April 2019 to April 2021, he was a tenure-track Associate Professor at the 
 My main research interests lie in formal methods for concurrent and distributed systems, with a particular focus on reversibility as a foundational principle for computation. In this context, I aim to develop primitives for automatic fault handling and the design of reliable systems through reversible and recoverable computation models. More recently, I have become interested in quantitative aspects—such as timing and stochastic behaviours—of reversible systems, as well as their applications to quantum computing.
 
 ## Projects
-
 * JSPS Fellowship 2025 on reversibility and go programming @Nagoya University
 * co-PI of the Italian Mur Prin Project [DeKLA](https://sites.google.com/uniurb.it/dekla-project/): Developing Kleene Logics and their Applications
+* Associate Partner of the MSCA - Doctoral Network [E-Core](https://e-core.nws.cs.unibo.it/)
 * Work Package Leader of the Italian Mur Prin Project [NiRvAna](http://www.sti.uniurb.it/nirvana/): Noninterference and Reversible Analysis in Private Blockchains
 * Local Leader for Uniba (former Uniurb) of the MSCA Staff Exchange [QCOMICAL](https://wdi.centralesupelec.fr/qcomical/) on quantum computing
 * Vice Coordinator of [RCR](https://rcr-group.github.io/): Reversible Computing Research Group
@@ -47,13 +47,15 @@ My main research interests lie in formal methods for concurrent and distributed 
 * Hereditary History-Preserving  Bisimilarity: Characterizations Via Backward Ready Multisets [preprint](https://arxiv.org/pdf/2512.06959)
 
 
+# Editorial Work
+  * [Discover Computing](https://link.springer.com/journal/10791) -- Member of the Editorial Board
+
 ## Events
-* PC Member of CONCUR 2027
-* PC Member of Reversible Comptuation 2027
+* PC Member of [CONCUR 2027](https://confest2027.imtlucca.it/concur/index.html)
+* PC Member of [Reversible Comptuation 2027](https://reversible-computation.github.io/)
 
 
 ## Past Events
-
 * General chair of [DisCoTec 2026](https://www.discotec.org/2026/)
 * Co-Chair of [FORTE 2025](https://www.discotec.org/2025/forte)
 * Organizer of [CORSE](https://www.discotec.org/2025/satellite/corse) a WS to celebrate J-B Stefani ([proceedings](https://link.springer.com/book/10.1007/978-3-031-99717-4))

@@ -38,16 +38,16 @@ My main research interests lie in formal methods for concurrent and distributed 
 * WG-Leader of the Software and Systems working group of the  COST Action IC1405 on Reversible Computation
 * Marie Curie Individual Fellowship project  [RCADE](https://cordis.europa.eu/project/id/794405) on Reversible Debugger
 
-# PhD Students
+## PhD Students
 * Vitaly Burvalev (PhD, Improving the efficiency of tuple spaces)
 * Doriana Medić (PhD, Relative expressiveness of calculi for reversible concurrency)
 
-# Current Working Papers
+## Current Working Papers
 * Modeling Error Propagation in CCS with McCarthy-Style Three-Valued Logic [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6172806)
 * Hereditary History-Preserving  Bisimilarity: Characterizations Via Backward Ready Multisets [preprint](https://arxiv.org/pdf/2512.06959)
 
 
-# Editorial Work
+## Editorial Work
   * [Discover Computing](https://link.springer.com/journal/10791) -- Member of the Editorial Board
 
 ## Events

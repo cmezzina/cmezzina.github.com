@@ -65,14 +65,13 @@ My main research interests lie in formal methods for concurrent and distributed 
 * Organizer and Lecturer of the Training School in Reversible Computation (28-31 August 2017, Torun, Poland)
 
 ## Recent Papers
-* On the Encodability of Reversible Process Calculi (accepted at CONCUR 2026) ([proceedings](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.41)) ([extended abstract](https://arxiv.org/pdf/2606.25916))
-* Fine-grained Causal Reversibility for
-Asynchronous Channel-based Programming (accepted at ICTAC2026)
+* On the Encodability of Reversible Process Calculi  CONCUR 2026 ([proceedings](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CONCUR.2026.41)) ([extended abstract](https://arxiv.org/pdf/2606.25916))
+* Fine-grained Causal Reversibility for Asynchronous Channel-based Programming  ICTAC2026
  ([extended abstract](https://arxiv.org/pdf/2608.29225))
-* Quantitative 4-Valued Information Aggregation in Multi-Agent Systems (accepted ac CIFMA2026) [draft](https://cifma.github.io/Papers-2026/S1-3-Aldini-et-al.pdf)
-* A Logical 3-valued Semantics for Nondeterministic Choice (accepted at [LFSA2026](https://lsfa-workshop.github.io/2026/)) ([proceedings](https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?LFSA2026.1))
+* Quantitative 4-Valued Information Aggregation in Multi-Agent Systems CIFMA2026 ([draft](https://cifma.github.io/Papers-2026/S1-3-Aldini-et-al.pdf))
+* A Logical 3-valued Semantics for Nondeterministic Choice [LFSA2026](https://lsfa-workshop.github.io/2026/) ([proceedings](https://cgi.cse.unsw.edu.au/~eptcs/paper.cgi?LFSA2026.1))
 
-* On asynchrony and reversibility in CCS (accepted at ICE 2026) ([proceedings](https://arxiv.org/abs/2609.34925v1))
+* On asynchrony and reversibility in CCS ICE2026 ([proceedings](https://arxiv.org/abs/2609.34925v1))
 
 * Introducing Time Passage to the Reversible Semantics for Erlang RC2026
 
